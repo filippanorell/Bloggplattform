@@ -22,9 +22,9 @@ h1 {
   justify-content: center;
   align-items: center;
   text-align: center;
-  background-color: ;
 }
-.btn-dark {
+.btn-dark,
+.add-comment-btn {
   background-color: #ffc500 !important;
   border-color: #ffc500 !important;
   color: black !important;
